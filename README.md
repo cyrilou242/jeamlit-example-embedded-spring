@@ -1,2 +1,2 @@
-# jeamlit-example-embedded-spring
-Example Jeamlit app that you can fork. Embedded in a Spring project.
+# javelit-example-embedded-spring
+Example Javelit app that you can fork. Embedded in a Spring project.
